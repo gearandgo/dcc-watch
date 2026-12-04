@@ -1,5 +1,1678 @@
 [
  {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "TrueScale",
+  "added": [
+   {
+    "code": "TSMMC0030",
+    "title": "Harley Davidson  - Fatboy 2025 black - 1:12 - TrueScale - TSMMC0030 - TSMMC0030",
+    "status": "pre-order",
+    "available": "July 2027",
+    "url": "https://www.diecastcompany.nl/article/TSMMC0030",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362755_1.jpg"
+   },
+   {
+    "code": "TSMMC0029",
+    "title": "Harley Davidson  - VRSCDX 2017 black/white - 1:12 - TrueScale - TSMMC0029 - TSMMC0029",
+    "status": "pre-order",
+    "available": "July 2027",
+    "url": "https://www.diecastcompany.nl/article/TSMMC0029",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362754_1.jpg"
+   },
+   {
+    "code": "TSM430898",
+    "title": "Lamborghini  - Huracan  2024 red/white - 1:43 - TrueScale - TSM430898 - TSM430898",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TSM430898",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.351/351364_1.jpg"
+   }
+  ],
+  "removed": [
+   {
+    "code": "TSMV0030",
+    "title": "Mazda  - RX7 1982 white - 1:43 - TrueScale - TSMV0030 - TSMV0030",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TSMV0030",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.351/351366_1.jpg",
+    "first_seen": "2026-09-17 11:28",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   }
+  ],
+  "changed": []
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "Ignition",
+  "added": [
+   {
+    "code": "IG4097",
+    "title": "Nissan  - Skyline GT-R Mine white - 1:64 - Ignition - IG4097 - IG4097",
+    "status": "pre-order",
+    "available": "August 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4097",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362748_1.jpg"
+   },
+   {
+    "code": "IG4106",
+    "title": "Porsche  - RWB 997 pink - 1:64 - Ignition - IG4106 - IG4106",
+    "status": "pre-order",
+    "available": "August 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4106",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362746_1.jpg"
+   },
+   {
+    "code": "IG4214",
+    "title": "Porsche  - RWB 993 orange - 1:64 - Ignition - IG4214 - IG4214",
+    "status": "pre-order",
+    "available": "August 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4214",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362745_1.jpg"
+   },
+   {
+    "code": "IG4355",
+    "title": "Nissan  - Skyline GT-R (BNR34) blue metallic - 1:43 - Ignition - IG4355 - IG4355",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4355",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362744_1.jpg"
+   },
+   {
+    "code": "IG4354",
+    "title": "Nissan  - Nismo Omori Factory CRS grey - 1:43 - Ignition - IG4354 - IG4354",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4354",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362743_1.jpg"
+   },
+   {
+    "code": "IG4084",
+    "title": "Toyota  - Alphard Z (H40W) gold - 1:18 - Ignition - IG4084 - IG4084",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4084",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362742_1.jpg"
+   },
+   {
+    "code": "IG4086",
+    "title": "Toyota  - Alphard Z (H40W) black - 1:18 - Ignition - IG4086 - IG4086",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4086",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362741_2.jpg"
+   },
+   {
+    "code": "IG4085",
+    "title": "Toyota  - Alphard Z (H40W) pearl white - 1:18 - Ignition - IG4085 - IG4085",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4085",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362740_1.jpg"
+   },
+   {
+    "code": "IG4247",
+    "title": "Nissan  - Silvia Spec R (S15) yellow - 1:18 - Ignition - IG4247 - IG4247",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4247",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362739_1.jpg"
+   },
+   {
+    "code": "IG4248",
+    "title": "Nissan  - Silvia Spec R (S15) blue metallic - 1:18 - Ignition - IG4248 - IG4248",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4248",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362738_1.jpg"
+   },
+   {
+    "code": "IG4245",
+    "title": "Nissan  - Silvia Spec R (S15) gun metallic - 1:18 - Ignition - IG4245 - IG4245",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4245",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362737_1.jpg"
+   },
+   {
+    "code": "IG4150",
+    "title": "Honda  - NSX (NC1) blue metallic - 1:18 - Ignition - IG4150 - IG4150",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4150",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362736_1.jpg"
+   },
+   {
+    "code": "IG4151",
+    "title": "Honda  - NSX (NC1) dark silver - 1:18 - Ignition - IG4151 - IG4151",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4151",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362735_1.jpg"
+   },
+   {
+    "code": "IG4205",
+    "title": "Nissan  - Stagea R34 GT-R Wagon blue metallic - 1:18 - Ignition - IG4205 - IG4205",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4205",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362734_1.jpg"
+   },
+   {
+    "code": "IG4203",
+    "title": "Nissan  - Stagea R34 GT-R Wagon white - 1:18 - Ignition - IG4203 - IG4203",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4203",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362733_1.jpg"
+   },
+   {
+    "code": "IG4199",
+    "title": "Nissan  - Skyline ER34 blue metallic - 1:18 - Ignition - IG4199 - IG4199",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4199",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362732_1.jpg"
+   },
+   {
+    "code": "IG4196",
+    "title": "Nissan  - Skyline ER34 various - 1:18 - Ignition - IG4196 - IG4196",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4196",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362731_1.jpg"
+   },
+   {
+    "code": "IG3950",
+    "title": "Nissan  - S14 Silvia BOSS V2 orange - 1:18 - Ignition - IG3950 - IG3950",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG3950",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362730_1.jpg"
+   },
+   {
+    "code": "IG3953",
+    "title": "Nissan  - S14 Silvia BOSS V2 blue/purple metallic - 1:18 - Ignition - IG3953 - IG3953",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG3953",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362729_1.jpg"
+   },
+   {
+    "code": "IG3952",
+    "title": "Nissan  - S14 Silvia BOSS V2 white/blue - 1:18 - Ignition - IG3952 - IG3952",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG3952",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362728_1.jpg"
+   },
+   {
+    "code": "IG4130",
+    "title": "Mazda  - FD3S RX-7 black - 1:18 - Ignition - IG4130 - IG4130",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4130",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362727_1.jpg"
+   },
+   {
+    "code": "IG4128",
+    "title": "Mazda  - FD3S RX-7 orange/green - 1:18 - Ignition - IG4128 - IG4128",
+    "status": "pre-order",
+    "available": "September 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4128",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362726_1.jpg"
+   },
+   {
+    "code": "IG3329",
+    "title": "Honda  - Integra  (DC5) TYPE R  red - 1:18 - Ignition - IG3329 - IG3329",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IG3329",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.360/360966_1.jpg"
+   },
+   {
+    "code": "IG3864",
+    "title": "Toyota  - Corolla Levin various - 1:18 - Ignition - IG3864 - IG3864",
+    "status": "pre-order",
+    "available": "February 2027",
+    "url": "https://www.diecastcompany.nl/article/IG3864",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.358/358380_1.jpg"
+   },
+   {
+    "code": "IG3902",
+    "title": "Nissan  - Gloria CIMA (Y31)  light blue - 1:18 - Ignition - IG3902 - IG3902",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IG3902",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354991_1.jpg"
+   },
+   {
+    "code": "IG4010",
+    "title": "Nissan  - Skyline GTS-R (R31)  black/silver - 1:18 - Ignition - IG4010 - IG4010",
+    "status": "pre-order",
+    "available": "February 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4010",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352026_1.jpg"
+   },
+   {
+    "code": "IG3821",
+    "title": "Toyota  - Mark II Grande (GX71) white/gold - 1:18 - Ignition - IG3821 - IG3821",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IG3821",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.347/347521_1.jpg"
+   },
+   {
+    "code": "IG3306",
+    "title": "Datsun  - Bluebird 510 red - 1:18 - Ignition - IG3306 - IG3306",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IG3306",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.337/337797_1.jpg"
+   }
+  ],
+  "removed": [
+   {
+    "code": "IG3969",
+    "title": "Mitsubishi  - EX GSR Turbo (A175A) white/orange - 1:18 - Ignition - IG3969 - IG3969",
+    "status": "pre-order",
+    "available": "February 2027",
+    "url": "https://www.diecastcompany.nl/article/IG3969",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.360/360032_1.jpg",
+    "first_seen": "2026-09-17 11:28",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "IG3855",
+    "title": "Toyota  - Mark II white - 1:18 - Ignition - IG3855 - IG3855",
+    "status": "pre-order",
+    "available": "February 2027",
+    "url": "https://www.diecastcompany.nl/article/IG3855",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.355/355336_1.jpg",
+    "first_seen": "2026-09-17 11:28",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "IG4060",
+    "title": "Mercedes Benz  - 190E gold - 1:18 - Ignition - IG4060 - IG4060",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IG4060",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353664_1.jpg",
+    "first_seen": "2026-09-17 11:28",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "IG3760",
+    "title": "Nissan  - 180SX white - 1:18 - Ignition - IG3760 - IG3760",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IG3760",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.349/349620_1.jpg",
+    "first_seen": "2026-09-17 11:28",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "IG3553",
+    "title": "Subaru  - Impreza WRX Type R Sti white - 1:18 - Ignition - IG3553 - IG3553",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IG3553",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.343/343404_1.jpg",
+    "first_seen": "2026-09-17 11:28",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "IG4050",
+    "title": "Nissan  - Top Secret Fairlady Z (Z33) orange metallic - 1:18 - Ignition - IG4050 - IG4050",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/IG4050",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361708_1.jpg",
+    "first_seen": "2026-10-06 11:04",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   }
+  ],
+  "changed": []
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "GT Spirit",
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "old": {
+     "code": "GT605",
+     "title": "Porsche  - RWB Garuda 2014 garuda gold - 1:18 - GT Spirit - GT605 - GT605",
+     "status": "pre-order",
+     "available": "May 2027",
+     "url": "https://www.diecastcompany.nl/article/GT605",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362269_1.jpg",
+     "first_seen": "2026-11-05 12:49",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "GT605",
+     "title": "Porsche  - RWB Garuda 2014 garuda gold - 1:18 - GT Spirit - GT605 - GT605",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/GT605",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362269_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "GT985",
+     "title": "Toyota  - GR86 2026 white/green/red - 1:18 - GT Spirit - GT985 - GT985",
+     "status": "pre-order",
+     "available": "January 2027",
+     "url": "https://www.diecastcompany.nl/article/GT985",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360153_1.jpg",
+     "first_seen": "2026-09-17 11:28",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "GT985",
+     "title": "Toyota  - GR86 2026 white/green/red - 1:18 - GT Spirit - GT985 - GT985",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/GT985",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360153_1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "Black Box Diorama",
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "old": {
+     "code": "KL909013",
+     "title": "diorama Accessoires - Chinese Villa  - 1:64 - Black Box Diorama - KL909013 - KL909013",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/KL909013",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362628_1.jpg",
+     "first_seen": "2026-11-26 00:45",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "KL909013",
+     "title": "diorama Accessoires - Chinese Villa  - 1:64 - Black Box Diorama - KL909013 - KL909013",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/KL909013",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362628_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "KL906005",
+     "title": "diorama Accessoires - Steel Truss Overpass Parking  - 1:64 - Black Box Diorama - KL906005 - KL906005",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/KL906005",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362626_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "KL906005",
+     "title": "diorama Accessoires - Steel Truss Overpass Parking  - 1:64 - Black Box Diorama - KL906005 - KL906005",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/KL906005",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362626_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MO941503",
+     "title": "diorama Accessoires - Iron Dames Framed Diorama  - 1:64 - Black Box Diorama - MO941503 - MO941503",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MO941503",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362614_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MO941503",
+     "title": "diorama Accessoires - Iron Dames Framed Diorama  - 1:64 - Black Box Diorama - MO941503 - MO941503",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/MO941503",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362614_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MO970110",
+     "title": "diorama Accessoires - Children’s Playground   - 1:64 - Black Box Diorama - MO970110 - MO970110",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MO970110",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362603_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MO970110",
+     "title": "diorama Accessoires - Children’s Playground   - 1:64 - Black Box Diorama - MO970110 - MO970110",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/MO970110",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362603_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MB400230",
+     "title": "diorama Accessoires - Green Rexy  Container   - 1:64 - Black Box Diorama - MB400230 - MB400230",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MB400230",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362597_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MB400230",
+     "title": "diorama Accessoires - Green Rexy  Container   - 1:64 - Black Box Diorama - MB400230 - MB400230",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/MB400230",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362597_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MB400228",
+     "title": "diorama Accessoires - Two-Story American Auto Repair  - 1:64 - Black Box Diorama - MB400228 - MB400228",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MB400228",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362594_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MB400228",
+     "title": "diorama Accessoires - Two-Story American Auto Repair  - 1:64 - Black Box Diorama - MB400228 - MB400228",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/MB400228",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362594_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MO936605",
+     "title": "diorama Accessoires - Japanese Parking Garage Dioram  - 1:64 - Black Box Diorama - MO936605 - MO936605",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MO936605",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362593_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MO936605",
+     "title": "diorama Accessoires - Japanese Parking Garage Dioram  - 1:64 - Black Box Diorama - MO936605 - MO936605",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/MO936605",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362593_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MO970109",
+     "title": "diorama Accessoires - RWB Turntable Diorama  - 1:64 - Black Box Diorama - MO970109 - MO970109",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/MO970109",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362588_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MO970109",
+     "title": "diorama Accessoires - RWB Turntable Diorama  - 1:64 - Black Box Diorama - MO970109 - MO970109",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MO970109",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362588_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MO960202",
+     "title": "diorama Accessoires - Streetside Diorama  - 1:64 - Black Box Diorama - MO960202 - MO960202",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MO960202",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362577_1.jpg",
+     "first_seen": "2026-11-25 15:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MO960202",
+     "title": "diorama Accessoires - Streetside Diorama  - 1:64 - Black Box Diorama - MO960202 - MO960202",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/MO960202",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362577_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "MO941312b",
+     "title": "diorama Accessoires - Infinity Mirror diorama B various - 1:64 - Black Box Diorama - MO941312b - MO941312b",
+     "status": "pre-order",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MO941312b",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357491_1.jpg",
+     "first_seen": "2026-11-20 13:41",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "MO941312b",
+     "title": "diorama Accessoires - Infinity Mirror diorama B various - 1:64 - Black Box Diorama - MO941312b - MO941312b",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/MO941312b",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357491_1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "Hotwheels",
+  "added": [
+   {
+    "code": "hwmvHNR88-979R~24",
+    "title": "Assortment/ Mix  - Turbo Wave *Fast & the Furious various - 1:64 - Hotwheels - HNR88-979R - hwmvHNR88-979R",
+    "status": "pre-order",
+    "available": "January 2027",
+    "url": "https://www.diecastcompany.nl/article/hwmvHNR88-979R~24",
+    "image": "https://www.diecastcompany.nl/diecast/images/no_picture.jpg"
+   },
+   {
+    "code": "hwmvGJT68-978N~10",
+    "title": "Assortment/ Mix  - Boulevard series  2027 various - 1:64 - Hotwheels - GJT68-978N - hwmvGJT68-978N",
+    "status": "pre-order",
+    "available": "April 2027",
+    "url": "https://www.diecastcompany.nl/article/hwmvGJT68-978N~10",
+    "image": "https://www.diecastcompany.nl/diecast/images/no_picture.jpg"
+   },
+   {
+    "code": "hwmvJBL56",
+    "title": "Helicopters  - Airwolf  white/black/yellow - 1:64 - Hotwheels - JBL56 - hwmvJBL56",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJBL56",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359974_1.jpg"
+   },
+   {
+    "code": "hwmvJBL10",
+    "title": "Nissan  - Laurel C33 black - 1:64 - Hotwheels - JBL10 - hwmvJBL10",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJBL10",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359893_1.jpg"
+   },
+   {
+    "code": "hwmvJHW73",
+    "title": "Chevrolet  - Chevelle SS 1970 red - 1:64 - Hotwheels - JHW73 - hwmvJHW73",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJHW73",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.356/356656_1.jpg"
+   },
+   {
+    "code": "hwmv54886-97DL",
+    "title": "Assortment/ Mix  - Hotwheels 10-pack 2026 various - 1:64 - Hotwheels - 54886-97DL - hwmv54886-97DL",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmv54886-97DL",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354292_1.jpg"
+   },
+   {
+    "code": "hwmv5785-97KN~72",
+    "title": "Assortment/ Mix  - 2026 various - 1:64 - Hotwheels - 5785-97KN - hwmv5785-97KN",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmv5785-97KN~72",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353384_1.jpg"
+   },
+   {
+    "code": "hwmvJHW81",
+    "title": "BMW  - 733i 1983 burgundy - 1:64 - Hotwheels - JHW81 - hwmvJHW81",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJHW81",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352995_1.jpg"
+   },
+   {
+    "code": "hwmvJBM21",
+    "title": "Alpine  - A524 pink/blue - 1:64 - Hotwheels - JBM21 - hwmvJBM21",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJBM21",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352209_1.jpg"
+   },
+   {
+    "code": "hwacc181399~6",
+    "title": "Accessoires  - Luggage tag blue/red/black - Hotwheels - hwacc181399~6 - hwacc181399",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwacc181399~6",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348950_1.jpg"
+   },
+   {
+    "code": "hwmvJBL02",
+    "title": "Lamborghini  - Lamborghini Countach LP5000 QV red/grey - 1:64 - Hotwheels - JBL02 - hwmvJBL02",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJBL02",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348134_1.jpg"
+   },
+   {
+    "code": "hwmvHXD63-979J~10",
+    "title": "Assortment/ Mix  - Pop Culture 979H various - 1:64 - Hotwheels - HXD63 - hwmvHXD63-979J",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvHXD63-979J~10",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.343/343012_2.jpg"
+   },
+   {
+    "code": "hwmvHRT01",
+    "title": "Nissan  - Skyline HT 2000GT-X red - 1:64 - Hotwheels - HRT01 - hwmvHRT01",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvHRT01",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.336/336857_1.jpg"
+   }
+  ],
+  "removed": [
+   {
+    "code": "hwmvJBL12",
+    "title": "Ford  - Bronco green - 1:64 - Hotwheels - JBL12 - hwmvJBL12",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJBL12",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359894_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvJMM91",
+    "title": "McLaren  - black/orange - 1:64 - Hotwheels - JMM91 - hwmvJMM91",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJMM91",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.356/356749_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmv54886-97DM",
+    "title": "Assortment/ Mix  - Hotwheels 10-pack 2026 various - 1:64 - Hotwheels - 54886-97DM - hwmv54886-97DM",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmv54886-97DM",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354293_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvHXD63-979Q~10",
+    "title": "Assortment/ Mix  - Pop Culture 979Q various - 1:64 - Hotwheels - HXD63 - hwmvHXD63-979Q",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvHXD63-979Q~10",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352998_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvJBM22",
+    "title": "Haas  - VF-24 black/white/red - 1:64 - Hotwheels - JBM22 - hwmvJBM22",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJBM22",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352210_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwacc181290~10",
+    "title": "Accessoires  - Notebook A5 extended cover white/green - Hotwheels - hwacc181290~10 - hwacc181290",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwacc181290~10",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348951_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwacc181153",
+    "title": "Accessoires  - Academy of Racing green - Hotwheels - hwacc181153 - hwacc181153",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwacc181153",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348868_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvHXD63-979K~10",
+    "title": "Assortment/ Mix  - Pop Culture 979K various - 1:64 - Hotwheels - HXD63 - hwmvHXD63-979K",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvHXD63-979K~10",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.343/343013_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvHRR99",
+    "title": "Jeep  - Wagoneer 1988 burgundy/cream - 1:64 - Hotwheels - HRR99 - hwmvHRR99",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvHRR99",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.337/337708_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvHHF13",
+    "title": "GMC  - Hummer EV yellow - 1:64 - Hotwheels - HHF13 - hwmvHHF13",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvHHF13",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.332/332847_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvJHW98",
+    "title": "GMC  - Panel Van various - 1:64 - Hotwheels - JHW98 - hwmvJHW98",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/hwmvJHW98",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359976_1.jpg",
+    "first_seen": "2026-09-18 17:02",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "hwmvGRT01-979R~10",
+    "title": "Toyota  - Toyota 90th  various - 1:64 - Hotwheels - GRT01-979R - hwmvGRT01-979R",
+    "status": "pre-order",
+    "available": "March 2027",
+    "url": "https://www.diecastcompany.nl/article/hwmvGRT01-979R~10",
+    "image": "https://www.diecastcompany.nl/diecast/images/no_picture.jpg",
+    "first_seen": "2026-10-28 16:52",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   }
+  ],
+  "changed": [
+   {
+    "old": {
+     "code": "hwmvJKL02-979F~6",
+     "title": "Assortment/ Mix  - Dash 979F 2027 various - 1:43 - Hotwheels - JKL02-979F~6 - hwmvJKL02-979F",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmvJKL02-979F~6",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362133_1.jpg",
+     "first_seen": "2026-10-29 11:10",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmvJKL02-979F~6",
+     "title": "Assortment/ Mix  - Dash 979F 2027 various - 1:43 - Hotwheels - JKL02-979F~6 - hwmvJKL02-979F",
+     "status": "pre-order",
+     "available": "January 2027",
+     "url": "https://www.diecastcompany.nl/article/hwmvJKL02-979F~6",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362133_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "hwmvJJV19-979E~4",
+     "title": "Assortment/ Mix  - Superstar Speeders Premium 2-p 2027 various - 1:64 - Hotwheels - JJV19-979E - hwmvJJV19-979E",
+     "status": "pre-order",
+     "available": "January 2027",
+     "url": "https://www.diecastcompany.nl/article/hwmvJJV19-979E~4",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362130_1.jpg",
+     "first_seen": "2026-10-29 11:10",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmvJJV19-979E~4",
+     "title": "Assortment/ Mix  - Superstar Speeders Premium 2-p 2027 various - 1:64 - Hotwheels - JJV19-979E - hwmvJJV19-979E",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmvJJV19-979E~4",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362130_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "hwmvGVD30-979U~8",
+     "title": "Mario Kart  - Mario Kart Gliders 2026 various - 1:64 - Hotwheels - GVD30-979U - hwmvGVD30-979U",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmvGVD30-979U~8",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355002_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmvGVD30-979U~8",
+     "title": "Mario Kart  - Mario Kart Gliders 2026 various - 1:64 - Hotwheels - GVD30-979U - hwmvGVD30-979U",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/hwmvGVD30-979U~8",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355002_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "hwmvGJT68-978M~10",
+     "title": "Assortment/ Mix  - Boulevard series  2027 various - 1:64 - Hotwheels - GJT68-978M - hwmvGJT68-978M",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/hwmvGJT68-978M~10",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362084_1.jpg",
+     "first_seen": "2026-11-11 23:11",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmvGJT68-978M~10",
+     "title": "Assortment/ Mix  - Boulevard series  2027 various - 1:64 - Hotwheels - GJT68-978M - hwmvGJT68-978M",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmvGJT68-978M~10",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362084_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "hwmvFPY86-975B~10",
+     "title": "Assortment/ Mix  - Exotic Envy various - 1:64 - Hotwheels - FPY86-975B - hwmvFPY86-975B",
+     "status": "pre-order",
+     "available": "February 2027",
+     "url": "https://www.diecastcompany.nl/article/hwmvFPY86-975B~10",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362068_1.jpg",
+     "first_seen": "2026-10-28 10:53",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmvFPY86-975B~10",
+     "title": "Assortment/ Mix  - Exotic Envy various - 1:64 - Hotwheels - FPY86-975B - hwmvFPY86-975B",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmvFPY86-975B~10",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362068_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "hwmv5785-97LJ~72",
+     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LJ - hwmv5785-97LJ",
+     "status": "pre-order",
+     "available": "May 2027",
+     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LJ~72",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361992_1.jpg",
+     "first_seen": "2026-10-23 09:39",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmv5785-97LJ~72",
+     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LJ - hwmv5785-97LJ",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LJ~72",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361992_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "hwmv5785-97LG~72",
+     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LG - hwmv5785-97LG",
+     "status": "pre-order",
+     "available": "March 2027",
+     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LG~72",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361990_1.jpg",
+     "first_seen": "2026-10-23 09:39",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmv5785-97LG~72",
+     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LG - hwmv5785-97LG",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LG~72",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361990_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "hwmvJKD96",
+     "title": "Williams  - various - 1:64 - Hotwheels - JKD96 - hwmvJKD96",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/hwmvJKD96",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.354/354369_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "hwmvJKD96",
+     "title": "Williams  - various - 1:64 - Hotwheels - JKD96 - hwmvJKD96",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/hwmvJKD96",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.354/354369_1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "Motorhelix",
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "old": {
+     "code": "M64305",
+     "title": "Mitsubishi  - Lancer Evolution VI 2026 white - 1:64 - Motorhelix - M64305 - M64305",
+     "status": "pre-order",
+     "available": "February 2027",
+     "url": "https://www.diecastcompany.nl/article/M64305",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361790_1.jpg",
+     "first_seen": "2026-12-02 08:20",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "M64305",
+     "title": "Mitsubishi  - Lancer Evolution VI 2026 white - 1:64 - Motorhelix - M64305 - M64305",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/M64305",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361790_1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "Inno Models",
+  "added": [],
+  "removed": [
+   {
+    "code": "IN64-KPGC10-YL23",
+    "title": "Nissan  - Skyline GT-R  yellow/black - 1:64 - Inno Models - IN64-KPGC10-YL23 - IN64-KPGC10-YL23",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/IN64-KPGC10-YL23",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.337/337083_2.jpg",
+    "first_seen": "2026-11-17 13:56",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   }
+  ],
+  "changed": []
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "Tarmac",
+  "added": [
+   {
+    "code": "TC- T64G-TL052-GR-B",
+    "title": "Koenigsegg  - Jesko Attack 2026 green-black accents - 1:64 - Tarmac - T64G-TL052-GR-B - TC- T64G-TL052-GR-B",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC- T64G-TL052-GR-B",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362719_1.jpg"
+   },
+   {
+    "code": "TC- T64G-TL052-GR",
+    "title": "Koenigsegg  - Jesko Attack 2026 green-black accents - 1:64 - Tarmac - T64G-TL052-GR - TC- T64G-TL052-GR",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TC- T64G-TL052-GR",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362718_1.jpg"
+   },
+   {
+    "code": "TC-T64G-018-PI-B",
+    "title": "Nissan  - Sylvia (S15) 2002 pink - 1:64 - Tarmac - T64G-018-PI-B - TC-T64G-018-PI-B",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-018-PI-B",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362717_1.jpg"
+   },
+   {
+    "code": "TC-T64G-018-PI",
+    "title": "Nissan  - Sylvia (S15) 2002 pink - 1:64 - Tarmac - T64G-018-PI - TC-T64G-018-PI",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-018-PI",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362716_1.jpg"
+   },
+   {
+    "code": "TC-T64G-088-06R-B",
+    "title": "Nissan  - Skyline GTR 2006 various - 1:64 - Tarmac - T64G-088-06R-B - TC-T64G-088-06R-B",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-088-06R-B",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362715_1.jpg"
+   },
+   {
+    "code": "TC-T64G-088-06R",
+    "title": "Nissan  - Skyline GTR 2006 various - 1:64 - Tarmac - T64G-088-06R - TC-T64G-088-06R",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-088-06R",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362714_1.jpg"
+   },
+   {
+    "code": "TC-T64G-048-93HKBR03-B",
+    "title": "Mitsubishi  - Lancer GSR Evolution I 1993 various - 1:64 - Tarmac - T64G-048-93HKBR03-B - TC-T64G-048-93HKBR03-B",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-048-93HKBR03-B",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362713_1.jpg"
+   },
+   {
+    "code": "TC-T64G-048-93HKBR03",
+    "title": "Mitsubishi  - Lancer GSR Evolution I 1993 various - 1:64 - Tarmac - T64G-048-93HKBR03 - TC-T64G-048-93HKBR03",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-048-93HKBR03",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362712_1.jpg"
+   },
+   {
+    "code": "T64G-078-PU-B",
+    "title": "Mitsubishi  - Lancer GSR Evolution VIII 2003 purple metallic - 1:64 - Tarmac - T64G-078-PU-B - T64G-078-PU-B",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/T64G-078-PU-B",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362711_1.jpg"
+   },
+   {
+    "code": "TC-T64G-078-PU",
+    "title": "Mitsubishi  - Lancer GSR Evolution VIII 2003 purple metallic - 1:64 - Tarmac - T64G-078-PU - TC-T64G-078-PU",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-078-PU",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362710_1.jpg"
+   },
+   {
+    "code": "TC-T64G-TL104-BL-B",
+    "title": "Apollo  - Intensa Emozione 2023 blue - 1:64 - Tarmac - T64G-TL104-BL-B - TC-T64G-TL104-BL-B",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-TL104-BL-B",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362709_1.jpg"
+   },
+   {
+    "code": "TC-T64G-TL104-BL",
+    "title": "Apollo  - Intensa Emozione 2023 blue - 1:64 - Tarmac - T64G-TL104-BL - TC-T64G-TL104-BL",
+    "status": "pre-order",
+    "available": "June 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-TL104-BL",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362708_1.jpg"
+   },
+   {
+    "code": "TC-TCP-PRB-01",
+    "title": "Trading Cards  - Pandem Rocket Bunny Capsule 01 various - Tarmac - TCP-PRB-01 - TC-TCP-PRB-01",
+    "status": "pre-order",
+    "available": "March 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-TCP-PRB-01",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362707_1.jpg"
+   },
+   {
+    "code": "TC-T64-030-PRE",
+    "title": "Bentley  - Continental  2018 silver/green - 1:64 - Tarmac - T64-030-PRE - TC-T64-030-PRE",
+    "status": "pre-order",
+    "available": "February 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64-030-PRE",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361307_1.jpg"
+   },
+   {
+    "code": "TC-T64G-075-DB-BL",
+    "title": "Mazda  - RX-7 2026 dark blue/black - 1:64 - Tarmac - T64G-075-DB-B - TC-T64G-075-DB-BL",
+    "status": "pre-order",
+    "available": "December 2026",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-075-DB-BL",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.357/357592_1.jpg"
+   },
+   {
+    "code": "TC-T64G-F064-LH3",
+    "title": "Mercedes Benz  - AMG W14 2023 black/blue - 1:64 - Tarmac - T64G-F064-LH3 - TC-T64G-F064-LH3",
+    "status": "pre-order",
+    "available": "December 2026",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-F064-LH3",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354779_1.jpg"
+   },
+   {
+    "code": "TC-T64-043-10TH",
+    "title": "Audi  - R8 LMS GT3 Evo II black/blue - 1:64 - Tarmac - T64-043-10TH - TC-T64-043-10TH",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TC-T64-043-10TH",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.350/350025_1.jpg"
+   },
+   {
+    "code": "TC-T64-083-PRE",
+    "title": "Ferrari  - F355 red - 1:64 - Tarmac - T64-083-PRE - TC-T64-083-PRE",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TC-T64-083-PRE",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.343/343278_1.jpg"
+   }
+  ],
+  "removed": [
+   {
+    "code": "TC-T64G-081-WH",
+    "title": "Toyota  - Aristo 1999 white - 1:64 - Tarmac - T64G-081-WH - TC-T64G-081-WH",
+    "status": "pre-order",
+    "available": "December 2026",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-081-WH",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.358/358774_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "TC-T64T-TL002-CC2",
+    "title": "Mitsubishi  - Fuso Canter various - 1:64 - Tarmac - T64T-TL002-CC2 - TC-T64T-TL002-CC2",
+    "status": "pre-order",
+    "available": "December 2026",
+    "url": "https://www.diecastcompany.nl/article/TC-T64T-TL002-CC2",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.355/355046_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "TC-T64-043-24MGP30",
+    "title": "Audi  - R8 white/blue/red - 1:64 - Tarmac - T64-043-24MGP30 - TC-T64-043-24MGP30",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TC-T64-043-24MGP30",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.351/351072_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "TC-T64S-023-73LM45",
+    "title": "Porsche  - 911 white/red - 1:64 - Tarmac - T64S-023-73LM45 - TC-T64S-023-73LM45",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TC-T64S-023-73LM45",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.345/345624_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "TC-T64G-102-SL",
+    "title": "Citroen  - Type H 1969 grey - 1:64 - Tarmac - T64G-102-SL - TC-T64G-102-SL",
+    "status": "pre-order",
+    "available": "April 2027",
+    "url": "https://www.diecastcompany.nl/article/TC-T64G-102-SL",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361808_1.jpg",
+    "first_seen": "2026-10-09 17:05",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "TC-T64W-005CH",
+    "title": "Rims & tires Accessoires - 2020 chrome/gun metal - 1:64 - Tarmac - T64W-005CH - TC-T64W-005CH",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/TC-T64W-005CH",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.306/306686_1.jpg",
+    "first_seen": "2026-11-13 12:41",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   }
+  ],
+  "changed": [
+   {
+    "old": {
+     "code": "TC-T64MC-009-24LM46",
+     "title": "BMW  - M4 GT3 2024 various - 1:64 - Tarmac - T64MC-009-24LM46 - TC-T64MC-009-24LM46",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64MC-009-24LM46",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362518_1.jpg",
+     "first_seen": "2026-11-20 13:41",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64MC-009-24LM46",
+     "title": "BMW  - M4 GT3 2024 various - 1:64 - Tarmac - T64MC-009-24LM46 - TC-T64MC-009-24LM46",
+     "status": "pre-order",
+     "available": "June 2027",
+     "url": "https://www.diecastcompany.nl/article/TC-T64MC-009-24LM46",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362518_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-074-SD-B",
+     "title": "Nissan  - Fairlady Z Veilside FFZ400 2025 yellow - 1:64 - Tarmac - T64G-074-SD-B - TC-T64G-074-SD-B",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-074-SD-B",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362324_1.jpg",
+     "first_seen": "2026-11-10 13:06",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-074-SD-B",
+     "title": "Nissan  - Fairlady Z Veilside FFZ400 2025 yellow - 1:64 - Tarmac - T64G-074-SD-B - TC-T64G-074-SD-B",
+     "status": "pre-order",
+     "available": "May 2027",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-074-SD-B",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362324_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-023-EVA01",
+     "title": "Nissan  - Silvia (S15) 2025 various - 1:64 - Tarmac - T64G-023-EVA01 - TC-T64G-023-EVA01",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-023-EVA01",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361815_1.jpg",
+     "first_seen": "2026-10-09 17:05",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-023-EVA01",
+     "title": "Nissan  - Silvia (S15) 2025 various - 1:64 - Tarmac - T64G-023-EVA01 - TC-T64G-023-EVA01",
+     "status": "pre-order",
+     "available": "April 2027",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-023-EVA01",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361815_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-042-SCB-BL",
+     "title": "Mercedes Benz  - AMG GT Black Series 2025 orange - 1:64 - Tarmac - T64G-042-SCB-B - TC-T64G-042-SCB-BL",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-042-SCB-BL",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361812_1.jpg",
+     "first_seen": "2026-10-09 17:05",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-042-SCB-BL",
+     "title": "Mercedes Benz  - AMG GT Black Series 2025 orange - 1:64 - Tarmac - T64G-042-SCB-B - TC-T64G-042-SCB-BL",
+     "status": "pre-order",
+     "available": "April 2027",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-042-SCB-BL",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361812_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64-085-24FR05",
+     "title": "Toyota  - Yaris 2024 white/red/black - 1:64 - Tarmac - T64-085-24FR05 - TC-T64-085-24FR05",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64-085-24FR05",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360773_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64-085-24FR05",
+     "title": "Toyota  - Yaris 2024 white/red/black - 1:64 - Tarmac - T64-085-24FR05 - TC-T64-085-24FR05",
+     "status": "pre-order",
+     "available": "January 2027",
+     "url": "https://www.diecastcompany.nl/article/TC-T64-085-24FR05",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360773_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64MC-023-WG",
+     "title": "Porsche  - GT3RS 2025 white - 1:64 - Tarmac - T64MC-023-WG - TC-T64MC-023-WG",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64MC-023-WG",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360376_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64MC-023-WG",
+     "title": "Porsche  - GT3RS 2025 white - 1:64 - Tarmac - T64MC-023-WG - TC-T64MC-023-WG",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64MC-023-WG",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360376_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-050-RE",
+     "title": "Mitsubishi  - Lancer GSR Evo III 1995 red - 1:64 - Tarmac - T64G-050-RE - TC-T64G-050-RE",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-050-RE",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360373_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-050-RE",
+     "title": "Mitsubishi  - Lancer GSR Evo III 1995 red - 1:64 - Tarmac - T64G-050-RE - TC-T64G-050-RE",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-050-RE",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360373_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64-098-KDS",
+     "title": "Lamborghini  - Miura  2026 white/pink - 1:64 - Tarmac - T64-098-KDS - TC-T64-098-KDS",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64-098-KDS",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.359/359989_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64-098-KDS",
+     "title": "Lamborghini  - Miura  2026 white/pink - 1:64 - Tarmac - T64-098-KDS - TC-T64-098-KDS",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64-098-KDS",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.359/359989_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-074-WH",
+     "title": "Nissan  - FFZ400 Veilside Fairlady Z 2025 white - 1:64 - Tarmac - T64G-074-WH - TC-T64G-074-WH",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-074-WH",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.359/359298_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-074-WH",
+     "title": "Nissan  - FFZ400 Veilside Fairlady Z 2025 white - 1:64 - Tarmac - T64G-074-WH - TC-T64G-074-WH",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-074-WH",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.359/359298_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-084-BL",
+     "title": "Porsche  - 928 1992 blue metallic - 1:64 - Tarmac - T64G-084-BL - TC-T64G-084-BL",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-084-BL",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.358/358345_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-084-BL",
+     "title": "Porsche  - 928 1992 blue metallic - 1:64 - Tarmac - T64G-084-BL - TC-T64G-084-BL",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-084-BL",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.358/358345_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-F070-OP3",
+     "title": "McLaren  - MCL60 2023 various - 1:64 - Tarmac - T64G-F070-OP3 - TC-T64G-F070-OP3",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-F070-OP3",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355048_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-F070-OP3",
+     "title": "McLaren  - MCL60 2023 various - 1:64 - Tarmac - T64G-F070-OP3 - TC-T64G-F070-OP3",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-F070-OP3",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355048_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-049-94HKBR03",
+     "title": "Mitsubishi  - Lance Evo II 1994 various - 1:64 - Tarmac - T64G-049-94HKBR03 - TC-T64G-049-94HKBR03",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-049-94HKBR03",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355045_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-049-94HKBR03",
+     "title": "Mitsubishi  - Lance Evo II 1994 various - 1:64 - Tarmac - T64G-049-94HKBR03 - TC-T64G-049-94HKBR03",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-049-94HKBR03",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355045_1.jpg"
+    }
+   },
+   {
+    "old": {
+     "code": "TC-T64G-TL046-SL",
+     "title": "Pagani  - Imola silver - 1:64 - Tarmac - T64G-TL046-SL - TC-T64G-TL046-SL",
+     "status": "current",
+     "available": "",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-TL046-SL",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355043_1.jpg",
+     "first_seen": "2026-09-17 10:57",
+     "last_seen": "2026-12-03 12:59",
+     "active": true
+    },
+    "new": {
+     "code": "TC-T64G-TL046-SL",
+     "title": "Pagani  - Imola silver - 1:64 - Tarmac - T64G-TL046-SL - TC-T64G-TL046-SL",
+     "status": "pre-order",
+     "available": "December 2026",
+     "url": "https://www.diecastcompany.nl/article/TC-T64G-TL046-SL",
+     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355043_1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "time": "2026-12-04 09:03",
+  "manufacturer": "Mini GT",
+  "added": [
+   {
+    "code": "MGT01421-R",
+    "title": "Mazda  - MX-5 (NA)  2021 red - 1:64 - Mini GT - MGT01421-R - MGT01421-R",
+    "status": "pre-order",
+    "available": "May 2027",
+    "url": "https://www.diecastcompany.nl/article/MGT01421-R",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362013_1.jpg"
+   },
+   {
+    "code": "MGT00926-007J",
+    "title": "Aston Martin  - V12 Vanquish  2002 silver - 1:64 - Mini GT - MGT00926-007J - MGT00926-007J",
+    "status": "pre-order",
+    "available": "February 2027",
+    "url": "https://www.diecastcompany.nl/article/MGT00926-007J",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361412_1.jpg"
+   },
+   {
+    "code": "MGT00920-007I",
+    "title": "Lotus  - Esprit S1 1977 white - 1:64 - Mini GT - MGT00920-007I - MGT00920-007I",
+    "status": "pre-order",
+    "available": "December 2026",
+    "url": "https://www.diecastcompany.nl/article/MGT00920-007I",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.360/360011_1.jpg"
+   },
+   {
+    "code": "MGT00918-007S",
+    "title": "Land Rover  - Defender 110 2012 grey - 1:64 - Mini GT - MGT00918-007S - MGT00918-007S",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/MGT00918-007S",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.358/358615_1.jpg"
+   }
+  ],
+  "removed": [
+   {
+    "code": "MGT00920-007E",
+    "title": "Lotus  - Esprit S1 1977 white - 1:64 - Mini GT - MGT00920-007E - MGT00920-007E",
+    "status": "pre-order",
+    "available": "December 2026",
+    "url": "https://www.diecastcompany.nl/article/MGT00920-007E",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.360/360009_1.jpg",
+    "first_seen": "2026-09-17 10:57",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "MGT00926-007G",
+    "title": "Aston Martin  - V12 Vanquish  2002 silver - 1:64 - Mini GT - MGT00926-007G - MGT00926-007G",
+    "status": "pre-order",
+    "available": "February 2027",
+    "url": "https://www.diecastcompany.nl/article/MGT00926-007G",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361411_1.jpg",
+    "first_seen": "2026-09-22 11:02",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "MGT01421-BL",
+    "title": "Mazda  - MX-5 (NA)  2021 red - 1:64 - Mini GT - MGT01421-BL - MGT01421-BL",
+    "status": "pre-order",
+    "available": "May 2027",
+    "url": "https://www.diecastcompany.nl/article/MGT01421-BL",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362014_1.jpg",
+    "first_seen": "2026-10-27 10:06",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "MGT01420-BL",
+    "title": "Chevrolet  - Corvette ZR1 red - 1:64 - Mini GT - MGT01420-BL - MGT01420-BL",
+    "status": "pre-order",
+    "available": "May 2027",
+    "url": "https://www.diecastcompany.nl/article/MGT01420-BL",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362011_1.jpg",
+    "first_seen": "2026-10-27 10:06",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "MGT00959-BL",
+    "title": "BMW  - I7 Xdrive60 2024 black/white - 1:64 - Mini GT - 00959-BL - MGT00959-BL",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/MGT00959-BL",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.344/344503_1.jpg",
+    "first_seen": "2026-11-13 12:41",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   },
+   {
+    "code": "MGT00767lhd",
+    "title": "McLaren  - MCL60 2023 orange/black - 1:64 - Mini GT - 00767-L - MGT00767lhd",
+    "status": "current",
+    "available": "",
+    "url": "https://www.diecastcompany.nl/article/MGT00767lhd",
+    "image": "https://www.diecastcompany.nl/images/artikelen/.337/337094_1.jpg",
+    "first_seen": "2026-12-02 08:20",
+    "last_seen": "2026-12-03 12:59",
+    "active": true
+   }
+  ],
+  "changed": []
+ },
+ {
   "time": "2026-12-03 12:59",
   "manufacturer": "TrueScale",
   "added": [],
@@ -75766,1134 +77439,5 @@
     }
    }
   ]
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "Trends Hobby",
-  "added": [
-   {
-    "code": "TH241085B",
-    "title": "Porsche  - 911 GT1 1998 blue - 1:64 - Trends Hobby - TH241085B - TH241085B",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/TH241085B",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352631_1.jpg"
-   }
-  ],
-  "removed": [
-   {
-    "code": "TH241083Q",
-    "title": "Lamborghini  - Huracan GT3 EVO2 2026 blue - 1:64 - Trends Hobby - 241083Q - TH241083Q",
-    "status": "pre-order",
-    "available": "November 2026",
-    "url": "https://www.diecastcompany.nl/article/TH241083Q",
-    "image": "https://www.diecastcompany.nl/diecast/images/no_picture.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "TH241083J",
-    "title": "Lamborghini  - Huracan GT3 EVO2 2023 red - 1:64 - Trends Hobby - 241083J - TH241083J",
-    "status": "pre-order",
-    "available": "November 2026",
-    "url": "https://www.diecastcompany.nl/article/TH241083J",
-    "image": "https://www.diecastcompany.nl/diecast/images/no_picture.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": []
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "Street Weapon",
-  "added": [
-   {
-    "code": "STW291",
-    "title": "BMW  - M4 G82 gunmetal gray - 1:64 - Street Weapon - STW291 - STW291",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/STW291",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359028_1.jpg"
-   },
-   {
-    "code": "STW145",
-    "title": "Kamaz  - Flatbed blue/yellow - 1:64 - Street Weapon - STW145 - STW145",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/STW145",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.346/346791_1.jpg"
-   }
-  ],
-  "removed": [
-   {
-    "code": "STW315",
-    "title": "Porsche  - 993 red - 1:64 - Street Weapon - STW315 - STW315",
-    "status": "pre-order",
-    "available": "January 2027",
-    "url": "https://www.diecastcompany.nl/article/STW315",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361049_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "STW306",
-    "title": "Porsche  - 933 purple - 1:64 - Street Weapon - STW306 - STW306",
-    "status": "pre-order",
-    "available": "January 2027",
-    "url": "https://www.diecastcompany.nl/article/STW306",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361040_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "STW289",
-    "title": "BMW  - M4 G82 red - 1:64 - Street Weapon - STW289 - STW289",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/STW289",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359026_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "STW244",
-    "title": "Ferrari  - F40 various - 1:64 - Street Weapon - STW244 - STW244",
-    "status": "pre-order",
-    "available": "January 2027",
-    "url": "https://www.diecastcompany.nl/article/STW244",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.357/357452_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "STW137",
-    "title": "Porsche  - RWB pink - 1:64 - Street Weapon - STW137 - STW137",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/STW137",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.346/346368_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": []
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "Microturbo",
-  "added": [
-   {
-    "code": "MT6405A16",
-    "title": "Rocket Bunny  - Tow Truck matte black - 1:64 - Microturbo - MT6405A16 - MT6405A16",
-    "status": "pre-order",
-    "available": "February 2027",
-    "url": "https://www.diecastcompany.nl/article/MT6405A16",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362203_1.jpg"
-   },
-   {
-    "code": "MT6407B1",
-    "title": "Nissan  - 180 SX Type X blue/white - 1:64 - Microturbo - MT6407B1 - MT6407B1",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/MT6407B1",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.345/345675_1.jpg"
-   }
-  ],
-  "removed": [
-   {
-    "code": "MT6404B3",
-    "title": "non  - Wing Truck white - 1:64 - Microturbo - MT6404B3 - MT6404B3",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/MT6404B3",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.345/345681_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": []
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "Ignition",
-  "added": [
-   {
-    "code": "IG2890",
-    "title": "Nissan  - Stagea 260RS black - 1:18 - Ignition - IG2890 - IG2890",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG2890",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.360/360958_1.jpg"
-   },
-   {
-    "code": "IG4070",
-    "title": "Nissan  - Sileighty green/grey - 1:18 - Ignition - IG4070 - IG4070",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG4070",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.358/358876_1.jpg"
-   },
-   {
-    "code": "IG3945",
-    "title": "Mazda  - RX-7 red - 1:18 - Ignition - IG3945 - IG3945",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3945",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.355/355326_1.jpg"
-   },
-   {
-    "code": "IG3750",
-    "title": "Ferrari  - LB-WORKS 512  black - 1:18 - Ignition - IG3750 - IG3750",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3750",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353653_1.jpg"
-   },
-   {
-    "code": "IG3722",
-    "title": "Nissan  - Fairlady 240ZG (HS30)  white - 1:18 - Ignition - IG3722 - IG3722",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3722",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.349/349607_1.jpg"
-   },
-   {
-    "code": "IG3639",
-    "title": "Nissan  - Top Secret 34GT-R (BNR34) grey - 1:18 - Ignition - IG3639 - IG3639",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3639",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.343/343394_1.jpg"
-   }
-  ],
-  "removed": [
-   {
-    "code": "IG4075",
-    "title": "Nissan  - Sileighty pink metallic - 1:18 - Ignition - IG4075 - IG4075",
-    "status": "pre-order",
-    "available": "March 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4075",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.360/360872_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4069",
-    "title": "Nissan  - Sileighty blue - 1:18 - Ignition - IG4069 - IG4069",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG4069",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.358/358875_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG3947",
-    "title": "Toyota  - Supra RZ (JZ80) purple matallic - 1:18 - Ignition - IG3947 - IG3947",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3947",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.358/358379_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4155",
-    "title": "Porsche  - RWB 993 blue - 1:18 - Ignition - IG4155 - IG4155",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG4155",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.358/358374_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG3862",
-    "title": "Toyota  - Corolla 1991 blue - 1:18 - Ignition - IG3862 - IG3862",
-    "status": "pre-order",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3862",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354994_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG3834",
-    "title": "Mitsubishi  - Lancer Evolution silver - 1:18 - Ignition - IG3834 - IG3834",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3834",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353119_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG3586",
-    "title": "Nissan  - VERTEX S13 Silvia purple metallic - 1:18 - Ignition - IG3586 - IG3586",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3586",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348639_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG3629",
-    "title": "Honda  - Civic (EK9) yellow - 1:18 - Ignition - IG3629 - IG3629",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/IG3629",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.340/340909_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4327",
-    "title": "Toyota  - Soarer (Z20) 2.0GT-Twin Turbo  black/silver - 1:18 - Ignition - IG4327 - IG4327",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4327",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361723_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4326",
-    "title": "Toyota  - Soarer (Z20) 3.0GT-LIMITED pearl white/gold - 1:18 - Ignition - IG4326 - IG4326",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4326",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361722_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4325",
-    "title": "Toyota  - Soarer (Z20) 2.0GT-Twin Turbo  white - 1:18 - Ignition - IG4325 - IG4325",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4325",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361721_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4087",
-    "title": "Toyota  - Alphard Z (H40W) gold - 1:18 - Ignition - IG4087 - IG4087",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4087",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361720_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4082",
-    "title": "Toyota  - Alphard Z (H40W) black - 1:18 - Ignition - IG4082 - IG4082",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4082",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361719_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4314",
-    "title": "Subaru  - WRX STI (CBA-VAB) pearl white - 1:18 - Ignition - IG4314 - IG4314",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4314",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361718_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4312",
-    "title": "Subaru  - WRX STI (CBA-VAB) blue metallic - 1:18 - Ignition - IG4312 - IG4312",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4312",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361717_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4057",
-    "title": "Honda  - Integra white/plain color - 1:18 - Ignition - IG4057 - IG4057",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4057",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361710_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "IG4055",
-    "title": "Honda  - Integra white - 1:18 - Ignition - IG4055 - IG4055",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/IG4055",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.361/361709_1.jpg",
-    "first_seen": "2026-10-06 11:04",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": []
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "GT Spirit",
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "old": {
-     "code": "GT1018",
-     "title": "Dodge  - Charger Daytona R/T 2024 plum crazy - 1:18 - GT Spirit - GT1018 - GT1018",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/GT1018",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360150_1.jpg",
-     "first_seen": "2026-09-17 11:28",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "GT1018",
-     "title": "Dodge  - Charger Daytona R/T 2024 plum crazy - 1:18 - GT Spirit - GT1018 - GT1018",
-     "status": "pre-order",
-     "available": "January 2027",
-     "url": "https://www.diecastcompany.nl/article/GT1018",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.360/360150_1.jpg"
-    }
-   }
-  ]
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "Black Box Diorama",
-  "added": [],
-  "removed": [
-   {
-    "code": "MO914051",
-    "title": "diorama Accessoires - Koenigsegg white/black - 1:64 - Black Box Diorama - MO914051 - MO914051",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/MO914051",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.349/349655_1.jpg",
-    "first_seen": "2026-09-17 11:28",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": [
-   {
-    "old": {
-     "code": "MO914413",
-     "title": "diorama Accessoires - Street circuit with light various - 1:64 - Black Box Diorama - MO914413 - MO914413",
-     "status": "pre-order",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/MO914413",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357493_1.jpg",
-     "first_seen": "2026-09-17 11:28",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "MO914413",
-     "title": "diorama Accessoires - Street circuit with light various - 1:64 - Black Box Diorama - MO914413 - MO914413",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/MO914413",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357493_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "MO941312a",
-     "title": "diorama Accessoires - Infinity Mirror diorama A various - 1:64 - Black Box Diorama - MO941312a - MO941312a",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/MO941312a",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357490_1.jpg",
-     "first_seen": "2026-09-17 11:28",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "MO941312a",
-     "title": "diorama Accessoires - Infinity Mirror diorama A various - 1:64 - Black Box Diorama - MO941312a - MO941312a",
-     "status": "pre-order",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/MO941312a",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357490_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "MO960216",
-     "title": "diorama Accessoires - Street-16 various - 1:64 - Black Box Diorama - MO960216 - MO960216",
-     "status": "pre-order",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/MO960216",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357488_1.jpg",
-     "first_seen": "2026-09-17 11:28",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "MO960216",
-     "title": "diorama Accessoires - Street-16 various - 1:64 - Black Box Diorama - MO960216 - MO960216",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/MO960216",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.357/357488_1.jpg"
-    }
-   }
-  ]
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "Hotwheels",
-  "added": [
-   {
-    "code": "hwmvJBL12",
-    "title": "Ford  - Bronco green - 1:64 - Hotwheels - JBL12 - hwmvJBL12",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJBL12",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359894_1.jpg"
-   },
-   {
-    "code": "hwmvJMM93",
-    "title": "Mercedes Benz AMG - black/blue - 1:64 - Hotwheels - JMM93 - hwmvJMM93",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJMM93",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.356/356750_1.jpg"
-   },
-   {
-    "code": "hwmvJKD97",
-    "title": "Aston Martin  - 1:64 - Hotwheels - JKD97 - hwmvJKD97",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJKD97",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354370_1.jpg"
-   },
-   {
-    "code": "hwmvJKD93",
-    "title": "Ferrari  - red - 1:64 - Hotwheels - JKD93 - hwmvJKD93",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJKD93",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354367_1.jpg"
-   },
-   {
-    "code": "hwmvJHW22",
-    "title": "Ferrari  - Enzo red - 1:64 - Hotwheels - JHW22 - hwmvJHW22",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJHW22",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354363_1.jpg"
-   },
-   {
-    "code": "hwmvJKF40",
-    "title": "Toyota  - Tacoma 2024 red - 1:64 - Hotwheels - JKF40 - hwmvJKF40",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJKF40",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354357_1.jpg"
-   },
-   {
-    "code": "hwmvJKF38",
-    "title": "Mercedes Benz  - G Class 1993 blue - 1:64 - Hotwheels - JKF38 - hwmvJKF38",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJKF38",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354355_1.jpg"
-   },
-   {
-    "code": "hwmv54886-97DF",
-    "title": "Assortment/ Mix  - Hotwheels 10-pack 2026 various - 1:64 - Hotwheels - 54886-97DF - hwmv54886-97DF",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmv54886-97DF",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354287_1.jpg"
-   },
-   {
-    "code": "hwmv5785-97KK~72",
-    "title": "Assortment/ Mix  - 2026 various - 1:64 - Hotwheels - 5785-97KK - hwmv5785-97KK",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmv5785-97KK~72",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353381_1.jpg"
-   },
-   {
-    "code": "hwmvHXD63-979S~10",
-    "title": "Assortment/ Mix  - Pop Culture 979S various - 1:64 - Hotwheels - HXD63 - hwmvHXD63-979S",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHXD63-979S~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353057_1.jpg"
-   },
-   {
-    "code": "hwmvHNW46-979R~10",
-    "title": "Assortment/ Mix  - F&F assortment various - 1:64 - Hotwheels - HNW46 - hwmvHNW46-979R",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHNW46-979R~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353053_1.jpg"
-   },
-   {
-    "code": "hwmvHBL96-979Y~8",
-    "title": "Assortment/ Mix  - Premium 2-packs various - 1:64 - Hotwheels - HBL96 - hwmvHBL96-979Y",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHBL96-979Y~8",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353016_1.jpg"
-   },
-   {
-    "code": "hwmvHNW46-979P~10",
-    "title": "Assortment/ Mix  - F&F assortment various - 1:64 - Hotwheels - HNW46 - hwmvHNW46-979P",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHNW46-979P~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353002_1.jpg"
-   },
-   {
-    "code": "hwmvJKD86",
-    "title": "Ferrari  - red - 1:64 - Hotwheels - JKD86 - hwmvJKD86",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJKD86",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352984_1.jpg"
-   },
-   {
-    "code": "hwmvJKD84",
-    "title": "Sauber  - green/black - 1:64 - Hotwheels - JKD84 - hwmvJKD84",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJKD84",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352982_1.jpg"
-   },
-   {
-    "code": "hwmvFPY86-976Q~10",
-    "title": "Assortment/ Mix  - Dirt Monsters various - 1:64 - Hotwheels - FPY86 - hwmvFPY86-976Q",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvFPY86-976Q~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352956_1.jpg"
-   },
-   {
-    "code": "hwacc182938",
-    "title": "Accessoires  - Legends Tour black - Hotwheels - 182938 - hwacc182938",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwacc182938",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352150_1.jpg"
-   },
-   {
-    "code": "hwacc182266~10",
-    "title": "Accessoires  - Glass pins on hard carton back beige/green - Hotwheels - hwacc182266~10 - hwacc182266",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwacc182266~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348942_1.jpg"
-   },
-   {
-    "code": "hwmvHNR88-979L~24",
-    "title": "Assortment/ Mix  - Reverse Graphics various - 1:64 - Hotwheels - HNR88 - hwmvHNR88-979L",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHNR88-979L~24",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.347/347148_1.jpg"
-   },
-   {
-    "code": "hwmvJBM11",
-    "title": "McLaren  - F1 Lando Norris 2024 orange/black - 1:64 - Hotwheels - JBM11 - hwmvJBM11",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJBM11",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.342/342948_1.jpg"
-   },
-   {
-    "code": "hwmvGJT68-978A~10",
-    "title": "Assortment/ Mix  - 2025 Boulevard dash 978A various - 1:64 - Hotwheels - GJT68 - hwmvGJT68-978A",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvGJT68-978A~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.342/342686_1.jpg"
-   },
-   {
-    "code": "hwmvFPY86-976L~10",
-    "title": "Assortment/ Mix  - Euro Speed Car Culture various - 1:64 - Hotwheels - FPY86 - hwmvFPY86-976L",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvFPY86-976L~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.342/342383_1.jpg"
-   },
-   {
-    "code": "hwmvHMD41-979E~6",
-    "title": "Assortment/ Mix  - 1/43 RealRiders Dash 979E various - 1:43 - Hotwheels - HMD41 - hwmvHMD41-979E",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHMD41-979E~6",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.334/334300_2.jpg"
-   }
-  ],
-  "removed": [
-   {
-    "code": "hwmvJBL91",
-    "title": "Nissan  - 370Z silver - 1:64 - Hotwheels - JBL91 - hwmvJBL91",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJBL91",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359945_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvJBL10",
-    "title": "Nissan  - Laurel C33 black - 1:64 - Hotwheels - JBL10 - hwmvJBL10",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJBL10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359893_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvJMM91",
-    "title": "McLaren  - black/orange - 1:64 - Hotwheels - JMM91 - hwmvJMM91",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJMM91",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.356/356749_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmv54886-97DJ",
-    "title": "Assortment/ Mix  - Hotwheels 10-pack 2026 various - 1:64 - Hotwheels - 54886-97DJ - hwmv54886-97DJ",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmv54886-97DJ",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354290_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmv5785-97KN~72",
-    "title": "Assortment/ Mix  - 2026 various - 1:64 - Hotwheels - 5785-97KN - hwmv5785-97KN",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmv5785-97KN~72",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353384_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvHNW46-979N~10",
-    "title": "Assortment/ Mix  - F&F assortment various - 1:64 - Hotwheels - HNW46 - hwmvHNW46-979N",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHNW46-979N~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.353/353000_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvJBM10",
-    "title": "Haas  - VF-24 black/white/red - 1:64 - Hotwheels - JBM10 - hwmvJBM10",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJBM10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.352/352211_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwacc181306~10",
-    "title": "Accessoires  - Notebook A5 extended cover white/brown - Hotwheels - hwacc181306~10 - hwacc181306",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwacc181306~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348952_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwacc181160",
-    "title": "Accessoires  - 60 Hot Wheels green/red - Hotwheels - hwacc181160 - hwacc181160",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwacc181160",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.348/348869_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvHXD63-979K~10",
-    "title": "Assortment/ Mix  - Pop Culture 979K various - 1:64 - Hotwheels - HXD63 - hwmvHXD63-979K",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHXD63-979K~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.343/343013_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvHYP72",
-    "title": "Ford  - Gran Torino Sport 1972 green/white - 1:64 - Hotwheels - HYP72 - hwmvHYP72",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHYP72",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.339/339814_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvHXD63-979D~10",
-    "title": "Assortment/ Mix  - Pop Culture 979D various - 1:64 - Hotwheels - HXD63 - hwmvHXD63-979D",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHXD63-979D~10",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.331/331833_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvHKD22",
-    "title": "Mazda  - RX-7 FD F&F white - 1:64 - Hotwheels - HKD22 - hwmvHKD22",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvHKD22",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.325/325815_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   },
-   {
-    "code": "hwmvJKF04",
-    "title": "Audi  - A4 touring Car 2008  - 1:64 - Hotwheels - JKF04 - hwmvJKF04",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/hwmvJKF04",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.354/354349_1.jpg",
-    "first_seen": "2026-10-20 15:25",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": [
-   {
-    "old": {
-     "code": "hwmvHNR88-979S~24",
-     "title": "Assortment/ Mix  - Boost Mode *Fast & the Furious various - 1:64 - Hotwheels - HNR88-979S - hwmvHNR88-979S",
-     "status": "pre-order",
-     "available": "January 2027",
-     "url": "https://www.diecastcompany.nl/article/hwmvHNR88-979S~24",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362098_1.jpg",
-     "first_seen": "2026-10-28 16:52",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmvHNR88-979S~24",
-     "title": "Assortment/ Mix  - Boost Mode *Fast & the Furious various - 1:64 - Hotwheels - HNR88-979S - hwmvHNR88-979S",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmvHNR88-979S~24",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362098_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "hwmvGDG83-977P~24",
-     "title": "Assortment/ Mix  - Lilo & Stitch 2027 various - 1:64 - Hotwheels - GDG83-977P - hwmvGDG83-977P",
-     "status": "pre-order",
-     "available": "January 2027",
-     "url": "https://www.diecastcompany.nl/article/hwmvGDG83-977P~24",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362081_1.jpg",
-     "first_seen": "2026-10-28 16:52",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmvGDG83-977P~24",
-     "title": "Assortment/ Mix  - Lilo & Stitch 2027 various - 1:64 - Hotwheels - GDG83-977P - hwmvGDG83-977P",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmvGDG83-977P~24",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.362/362081_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "hwmv5785-97LK~72",
-     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LK - hwmv5785-97LK",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LK~72",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361993_1.jpg",
-     "first_seen": "2026-10-23 09:39",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmv5785-97LK~72",
-     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LK - hwmv5785-97LK",
-     "status": "pre-order",
-     "available": "May 2027",
-     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LK~72",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361993_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "hwmv5785-97LJ~72",
-     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LJ - hwmv5785-97LJ",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LJ~72",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361992_1.jpg",
-     "first_seen": "2026-10-23 09:39",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmv5785-97LJ~72",
-     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LJ - hwmv5785-97LJ",
-     "status": "pre-order",
-     "available": "May 2027",
-     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LJ~72",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361992_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "hwmvHXD63-978A~10",
-     "title": "Assortment/ Mix  - Pop Culture Mix 1 various - 1:64 - Hotwheels - HXD63-978A - hwmvHXD63-978A",
-     "status": "pre-order",
-     "available": "November 2026",
-     "url": "https://www.diecastcompany.nl/article/hwmvHXD63-978A~10",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361960_1.jpg",
-     "first_seen": "2026-10-21 15:43",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmvHXD63-978A~10",
-     "title": "Assortment/ Mix  - Pop Culture Mix 1 various - 1:64 - Hotwheels - HXD63-978A - hwmvHXD63-978A",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmvHXD63-978A~10",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361960_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "hwmv5785-97LB~72",
-     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LB - hwmv5785-97LB",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LB~72",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361946_1.jpg",
-     "first_seen": "2026-10-23 09:39",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmv5785-97LB~72",
-     "title": "Assortment/ Mix  - 2027 various - 1:64 - Hotwheels - 5785-97LB - hwmv5785-97LB",
-     "status": "pre-order",
-     "available": "November 2026",
-     "url": "https://www.diecastcompany.nl/article/hwmv5785-97LB~72",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361946_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "hwmvGVD30-979V~8",
-     "title": "Mario Kart  - Mario Kart Gliders 2026 various - 1:64 - Hotwheels - GVD30-979V - hwmvGVD30-979V",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmvGVD30-979V~8",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355003_1.jpg",
-     "first_seen": "2026-09-17 10:57",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmvGVD30-979V~8",
-     "title": "Mario Kart  - Mario Kart Gliders 2026 various - 1:64 - Hotwheels - GVD30-979V - hwmvGVD30-979V",
-     "status": "pre-order",
-     "available": "November 2026",
-     "url": "https://www.diecastcompany.nl/article/hwmvGVD30-979V~8",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.355/355003_1.jpg"
-    }
-   },
-   {
-    "old": {
-     "code": "hwmvJKD96",
-     "title": "Williams  - various - 1:64 - Hotwheels - JKD96 - hwmvJKD96",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/hwmvJKD96",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.354/354369_1.jpg",
-     "first_seen": "2026-09-17 10:57",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "hwmvJKD96",
-     "title": "Williams  - various - 1:64 - Hotwheels - JKD96 - hwmvJKD96",
-     "status": "pre-order",
-     "available": "November 2026",
-     "url": "https://www.diecastcompany.nl/article/hwmvJKD96",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.354/354369_1.jpg"
-    }
-   }
-  ]
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "Motorhelix",
-  "added": [
-   {
-    "code": "MH64612DZ-DWP",
-    "title": "Mitsubishi  - Lancer Evolution IX GSR red/black - 1:64 - Motorhelix - MH64612DZ-DWP - MH64612DZ-DWP",
-    "status": "pre-order",
-    "available": "June 2027",
-    "url": "https://www.diecastcompany.nl/article/MH64612DZ-DWP",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362204_1.jpg"
-   }
-  ],
-  "removed": [
-   {
-    "code": "MH65024",
-    "title": "Honda  - Civic Type R black - 1:64 - Motorhelix - M65024 - MH65024",
-    "status": "pre-order",
-    "available": "December 2026",
-    "url": "https://www.diecastcompany.nl/article/MH65024",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.359/359102_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": [
-   {
-    "old": {
-     "code": "MH62307",
-     "title": "Porsche  - RWB 933 various - 1:64 - Motorhelix - M62307 - MH62307",
-     "status": "current",
-     "available": "",
-     "url": "https://www.diecastcompany.nl/article/MH62307",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361753_1.jpg",
-     "first_seen": "2026-10-07 11:05",
-     "last_seen": "2026-11-02 23:43",
-     "active": true
-    },
-    "new": {
-     "code": "MH62307",
-     "title": "Porsche  - RWB 933 various - 1:64 - Motorhelix - M62307 - MH62307",
-     "status": "pre-order",
-     "available": "February 2027",
-     "url": "https://www.diecastcompany.nl/article/MH62307",
-     "image": "https://www.diecastcompany.nl/images/artikelen/.361/361753_1.jpg"
-    }
-   }
-  ]
- },
- {
-  "time": "2026-11-03 12:28",
-  "manufacturer": "BBR",
-  "added": [
-   {
-    "code": "BBRFER64050",
-    "title": "Ferrari  - F50 1995 red - 1:64 - BBR - BBRFER64050 - BBRFER64050",
-    "status": "pre-order",
-    "available": "April 2027",
-    "url": "https://www.diecastcompany.nl/article/BBRFER64050",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362188_1.jpg"
-   },
-   {
-    "code": "BBRFER64049",
-    "title": "Ferrari  - 296 Speciale Piloti 2025 red/yellow - 1:64 - BBR - BBRFER64049 - BBRFER64049",
-    "status": "pre-order",
-    "available": "April 2027",
-    "url": "https://www.diecastcompany.nl/article/BBRFER64049",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362187_1.jpg"
-   },
-   {
-    "code": "BBRFER64048",
-    "title": "Ferrari  - 599 XX Evo 2012 yellow - 1:64 - BBR - BBRFER64048 - BBRFER64048",
-    "status": "pre-order",
-    "available": "April 2027",
-    "url": "https://www.diecastcompany.nl/article/BBRFER64048",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362186_1.jpg"
-   },
-   {
-    "code": "BBRFER64047",
-    "title": "Ferrari  - F80 2026 red - 1:64 - BBR - BBRFER64047 - BBRFER64047",
-    "status": "pre-order",
-    "available": "April 2027",
-    "url": "https://www.diecastcompany.nl/article/BBRFER64047",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.362/362185_1.jpg"
-   }
-  ],
-  "removed": [
-   {
-    "code": "BBRCS18011",
-    "title": "Ferrari  - 296 GT3 2025 blue/green - 1:18 - BBR - CS18011 - BBRCS18011",
-    "status": "current",
-    "available": "",
-    "url": "https://www.diecastcompany.nl/article/BBRCS18011",
-    "image": "https://www.diecastcompany.nl/images/artikelen/.351/351906_1.jpg",
-    "first_seen": "2026-09-17 10:57",
-    "last_seen": "2026-11-02 23:43",
-    "active": true
-   }
-  ],
-  "changed": []
  }
 ]
