@@ -293,7 +293,8 @@ def fmt_item(r):
 
 
 def build_report(results, now, include_changes=False):
-    lines = [f"Diecastcompany.nl – změny k {now:%d.%m.%Y %H:%M}", ""]
+    prefix = os.environ.get("REPORT_PREFIX", "")
+    lines = [f"{prefix}Diecastcompany.nl – změny k {now:%d.%m.%Y %H:%M}", ""]
     anything = False
     for name, d in results.items():
         if d["baseline"]:

@@ -1,0 +1,39 @@
+name: Inno64 – rychlé hlídání (21.–22. 12.)
+
+# Inno Models na diecastcompany.nl každých 5 minut, pondělí 21. 12. a úterý 22. 12.,
+# cca 6:00–23:00 českého času (cron je v UTC). Po 22. 12. se sám přestane spouštět.
+# Notifikace jdou do stejné Telegram skupiny jako běžný hlídač.
+on:
+  schedule:
+    - cron: "*/5 5-21 21,22 12 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dcc-watch
+  cancel-in-progress: false
+
+jobs:
+  inno:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python dcc_watch.py --only "Inno Models"
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          REPORT_PREFIX: "🚨 INNO64 – "
+      - name: Uložit stav zpět do repa
+        run: |
+          git config user.name "dcc-watch"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json reports/ docs/
+          git diff --cached --quiet || git commit -m "inno $(date -u +'%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push
