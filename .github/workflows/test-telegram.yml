@@ -1,0 +1,35 @@
+name: Test Telegram (jednorázový)
+
+# Pošle jednu ZKUŠEBNÍ zprávu do Telegram skupiny. Spustí se při pushi tohoto souboru,
+# pak se soubor zase smaže.
+on:
+  push:
+    paths:
+      - .github/workflows/test-telegram.yml
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Poslat zkušební zprávu
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, dcc_watch
+          cfg = json.load(open("config.json"))["telegram"]
+          text = (
+              "🧪 ZKUŠEBNÍ ZPRÁVA – nic se neděje\n\n"
+              "🚨 INNO64 – Inno Models je na DCC (TEST)\n"
+              "Takhle bude vypadat upozornění, až Inno64 LB-Silhouette WORKS Miura GT X'MAS 2026 opravdu naskočí.\n"
+              "Hlídač běží 21. a 22. 12. každých 5 minut."
+          )
+          dcc_watch.send_telegram(cfg, text)
+          PY
