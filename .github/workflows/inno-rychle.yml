@@ -33,6 +33,8 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           REPORT_PREFIX: "🚨 INNO64 – "
+          ALARM_KEYWORDS: "MIURA"
+          ALARM_REPEAT: "10"
       - name: Uložit stav zpět do repa
         run: |
           git config user.name "dcc-watch"

@@ -433,6 +433,17 @@ def main():
         return
     if cfg.get("telegram", {}).get("enabled"):
         send_telegram(cfg["telegram"], report)
+        # Poplach: nový kus s klíčovým slovem v názvu (např. MIURA) -> víc zpráv za sebou
+        keys = [k.strip().upper() for k in os.environ.get("ALARM_KEYWORDS", "").split(",") if k.strip()]
+        if keys:
+            hits = [r for d in results.values() if not d["baseline"] for r in d["added"]
+                    if any(k in (r.get("title") or "").upper() for k in keys)]
+            if hits:
+                repeat = int(os.environ.get("ALARM_REPEAT", "10"))
+                names = "\n".join(f"• {r.get('title')}\n  {r.get('url', '')}" for r in hits)
+                for i in range(repeat):
+                    send_telegram(cfg["telegram"], f"🚨🚨 POPLACH {i+1}/{repeat} – je to na DCC!\n{names}")
+                    time.sleep(3)
     if cfg.get("email", {}).get("enabled"):
         send_email(cfg["email"], report, now)
 
